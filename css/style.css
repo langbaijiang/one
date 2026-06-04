@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    background-color: #f4f8fb;
+    color: #333;
+}
+
+.container {
+    width: 1180px;
+    margin: 0 auto;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+/* 顶部标题 */
+.top {
+    background: linear-gradient(120deg, #075985, #0f766e);
+    color: white;
+    padding: 28px 0;
+    text-align: center;
+}
+
+.top h1 {
+    font-size: 36px;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+}
+
+.top p {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+/* 导航栏 */
+.nav {
+    background-color: #064e6d;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.nav li {
+    width: 160px;
+    text-align: center;
+}
+
+.nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    line-height: 52px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background-color: #0e7490;
+}
+
+/* 首页大图 */
+.banner {
+    height: 430px;
+    background: url("../image/home/banner.jpg") center/cover no-repeat;
+    position: relative;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 50, 80, 0.35);
+}
+
+.banner-text {
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 760px;
+    text-align: center;
+    color: white;
+}
+
+.banner-text h2 {
+    font-size: 46px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.banner-text p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* 通用栏目 */
+.section {
+    padding: 58px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: #075985;
+    margin-bottom: 32px;
+    letter-spacing: 2px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #0e7490;
+    margin: 14px auto 0;
+    border-radius: 4px;
+}
+
+/* 简介 */
+.intro {
+    background-color: white;
+}
+
+.intro p {
+    width: 900px;
+    margin: 0 auto 16px;
+    font-size: 17px;
+    line-height: 2;
+    text-indent: 2em;
+    color: #4b5563;
+}
+
+/* 首页模块 */
+.modules {
+    background-color: #eef7fb;
+}
+
+.card-box {
+    display: flex;
+    gap: 24px;
+}
+
+.card {
+    flex: 1;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #075985;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #4b5563;
+    font-size: 15px;
+    line-height: 1.8;
+    height: 82px;
+}
+
+.card-content a {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 8px 18px;
+    background-color: #0e7490;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.card-content a:hover {
+    background-color: #075985;
+}
+
+/* 城市印象 */
+.impression {
+    background-color: white;
+}
+
+.impression-box {
+    display: flex;
+    gap: 28px;
+}
+
+.impression-box div {
+    flex: 1;
+    padding: 28px;
+    background-color: #f0f9ff;
+    border-left: 6px solid #0e7490;
+    border-radius: 10px;
+}
+
+.impression-box h3 {
+    color: #075985;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.impression-box p {
+    color: #4b5563;
+    line-height: 1.8;
+}
+
+/* 底部 */
+.footer {
+    background-color: #1f2937;
+    color: #d1d5db;
+    text-align: center;
+    padding: 24px 0;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* 子页面通用样式 */
+.page-banner {
+    height: 260px;
+    background: linear-gradient(120deg, #075985, #0f766e);
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.page-banner h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+    letter-spacing: 3px;
+}
+
+.page-banner p {
+    font-size: 18px;
+}
+
+.page-content {
+    background-color: white;
+    padding: 60px 0;
+}
+
+.placeholder {
+    width: 850px;
+    margin: 0 auto;
+    padding: 38px;
+    background-color: #f0f9ff;
+    border-radius: 12px;
+    border-left: 6px solid #0e7490;
+}
+
+.placeholder h3 {
+    color: #075985;
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+.placeholder p {
+    font-size: 17px;
+    line-height: 2;
+    color: #4b5563;
+    text-indent: 2em;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 9px 22px;
+    background-color: #0e7490;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.back-home:hover {
+    background-color: #075985;
+}
